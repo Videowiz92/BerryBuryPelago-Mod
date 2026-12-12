@@ -1,0 +1,9 @@
+{
+  "name": "BerryBuryPelago",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Videowiz92/BerryBuryPelago-Mod",
+  "description": "Archipelago multiworld randomizer client for Berry Bury Berry.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

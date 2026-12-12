@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>BerryAP</AssemblyName>
+    <Product>Berry Bury Berry Archipelago</Product>
+    <Version>1.0.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json;
+      https://nuget.samboy.dev/v3/index.json
+    </RestoreAdditionalProjectSources>
+    <RootNamespace>BerryAP</RootNamespace>
+    <!-- Game DLLs to compile against. Defaults to the project's game copy; override with
+         dotnet build -p:GameDir="E:\SteamLibrary\steamapps\common\BerryBerryBerry" -->
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildThisFileDirectory)..\Game_BerryBuryBerry\Install</GameDir>
+    <GameManaged>$(GameDir)\BerryBerryBerryBerryBerryBerryBerryBerryBerry_Data\Managed</GameManaged>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Archipelago.MultiClient.Net" Version="6.7.1" />
+    <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" />
+    <PackageReference Include="BepInEx.PluginInfoProps" Version="2.1.0" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compile against the game's own Unity (6000.2.6), not a NuGet copy of a newer Unity. -->
+    <Reference Include="$(GameManaged)\UnityEngine*.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.InputSystem.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.Localization.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.ResourceManager.dll" Private="false" />
+    <!-- The game's own code: compiled against, never copied to the output or shipped. -->
+    <Reference Include="$(GameManaged)\Assembly-CSharp.dll" Private="false" />
+  </ItemGroup>
+</Project>
