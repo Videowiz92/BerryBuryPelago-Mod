@@ -42,7 +42,7 @@ namespace BerryAP.Ap
 
         public ConnectionUI(ConfigFile config)
         {
-            _host = config.Bind("Connection", "Host", "localhost:38281", "Archipelago server address and port");
+            _host = config.Bind("Connection", "Host", "archipelago.gg:", "Archipelago server address and port");
             _slot = config.Bind("Connection", "Slot", "", "Your slot (player) name");
             _password = config.Bind("Connection", "Password", "", "Room password (leave empty if none)");
         }
