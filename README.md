@@ -187,4 +187,4 @@ This is a fan project, not affiliated with or endorsed by the developers of Berr
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See [LICENSE](https://github.com/Videowiz92/BerryBuryPelago-Mod/blob/main/LICENSE).
