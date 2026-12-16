@@ -185,6 +185,8 @@ Any bugs or recommendations can be posted on the [Issues](https://github.com/Vid
 
 This is a fan project, not affiliated with or endorsed by the developers of Berry Bury Berry.
 
+This is an unofficial, community-made project. It is not affiliated with, endorsed by, or supported by the Archipelago project or its developers. Please don't ask for help with it in Archipelago's official channels; report problems on the [Issues page](https://github.com/Videowiz92/BerryBuryPelago-Mod/issues) instead.
+
 ## License
 
 MIT. See [LICENSE](https://github.com/Videowiz92/BerryBuryPelago-Mod/blob/main/LICENSE).
