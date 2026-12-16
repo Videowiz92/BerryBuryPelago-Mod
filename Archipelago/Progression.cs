@@ -32,6 +32,10 @@ namespace BerryAP.Ap
                 case BerryGrowth:
                     ApplyGrowthRate();
                     return true;
+                case "Progressive Berry Buddy":
+                    // Buddies past the 7 shop buttons (only from /send: the pool has 7). The save keeps them.
+                    if (isNew) UpgradeTreeManager.Singleton.SpawnANewCultistFromUpgradeButtonClick(0);
+                    return true;
                 case "Progressive Day Length":  // the 9th: Infinite Day
                     mods.ngMod_InfiniteDaytime = true;
                     var gm = GameManager.Singleton;
