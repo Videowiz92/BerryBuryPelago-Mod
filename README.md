@@ -174,7 +174,7 @@ After completing a multiworld, the folder associated with the finished seed can 
 
 ## Bugs and support
 
-Any bugs or recommendations can be posted on the [Issues](https://github.com/Videowiz92/BerryBuryPelago/issues) page of the AP world Repo.
+Any bugs or recommendations can be posted on the [Issues](https://github.com/Videowiz92/BerryBuryPelago-Mod/issues) page of the Mod Repo.
 
 ## Credits
 
